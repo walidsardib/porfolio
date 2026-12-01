@@ -7,14 +7,14 @@ import '../../case.css';
 
 // Mismos trabajos que en castellano, con los textos traducidos
 const worksEn = {
-  tacosstreet: { tagline: 'The Original French Tacos · Zaragoza', desc: 'Brand website for an urban food chain. Interactive menu, a build-your-taco configurator, custom animations and direct links to delivery apps.', caseStudy: '/en/projects/tacosstreet' },
+  tacosstreet: { tagline: 'The Original French Tacos · Zaragoza', desc: 'Brand website for an urban food chain. Interactive menu, a build-your-taco configurator, custom animations and direct links to delivery apps.', caseStudy: '/en/projects/tacosstreet/' },
   zazastop: { tagline: 'French tacos & Crousty', desc: 'Restaurant landing page with its own identity, a visual menu and ordering through Glovo and Uber Eats.' },
   barberia: { tagline: 'Barbershop in Zaragoza', desc: 'Website for a barbershop with appointment booking, a gallery of their work, services and direct contact via WhatsApp.' }
 };
 const works = worksEs.map(w => ({ ...w, ...worksEn[w.slug] }));
 
 // LaRue3x3 en inglés
-const projectsEn = projects.map(p => ({ ...p, href: '/en/larue3x3', tagline: 'Own product · From final-year project to product', desc: 'A platform to run 3x3 basketball leagues and tournaments: live games, statistics, an arena scoreboard and a digital scoring table.' }));
+const projectsEn = projects.map(p => ({ ...p, href: '/en/larue3x3/', tagline: 'Own product · From final-year project to product', desc: 'A platform to run 3x3 basketball leagues and tournaments: live games, statistics, an arena scoreboard and a digital scoring table.' }));
 
 // Lo que incluye un encargo de principio a fin
 const included = [
@@ -31,29 +31,30 @@ const included = [
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Web services — Walid Sardi · Custom websites in Zaragoza</title>
-  <meta name="description" content="Custom websites for businesses in Zaragoza: design, development, domain, hosting, SEO and maintenance. Tacos Street, ZazaStop and Gabriel's Barber." />
+  <title>Web design in Zaragoza: custom websites | Walid Sardi</title>
+  <meta name="description" content="Web design and development in Zaragoza for businesses and restaurants: custom websites with domain, hosting, SEO and maintenance. See real client work." />
   <meta name="author" content="Walid Sardi Boukhari" />
-  <link rel="canonical" href="https://walidsardib.es/en/services" />
-  <link rel="alternate" hreflang="es" href="https://walidsardib.es/servicios" />
-  <link rel="alternate" hreflang="en" href="https://walidsardib.es/en/services" />
-  <link rel="alternate" hreflang="x-default" href="https://walidsardib.es/servicios" />
+  <link rel="canonical" href="https://walidsardib.es/en/services/" />
+  <link rel="alternate" hreflang="es" href="https://walidsardib.es/servicios/" />
+  <link rel="alternate" hreflang="en" href="https://walidsardib.es/en/services/" />
+  <link rel="alternate" hreflang="x-default" href="https://walidsardib.es/servicios/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/favicon.svg" />
   <meta name="theme-color" content="#f0531c" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Web services — Walid Sardi" />
+  <meta property="og:title" content="Web design in Zaragoza | Walid Sardi" />
   <meta property="og:description" content="Custom websites for businesses: design, development, hosting, SEO and maintenance." />
-  <meta property="og:url" content="https://walidsardib.es/en/services" />
+  <meta property="og:url" content="https://walidsardib.es/en/services/" />
   <meta property="og:image" content="https://walidsardib.es/og.png?v=2" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://walidsardib.es/og.png?v=2" />
+  <script type="application/ld+json" set:html={JSON.stringify({"@context": "https://schema.org", "@type": "Service", "name": "Custom web design and development", "serviceType": "Custom web design and development", "description": "Web design and development in Zaragoza for businesses and restaurants: custom websites with domain, hosting, SEO and maintenance. See real client work.", "url": "https://walidsardib.es/en/services/", "areaServed": "Zaragoza", "provider": {"@type": "Person", "name": "Walid Sardi Boukhari", "url": "https://walidsardib.es/"}})} />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
-<Layout lang="en" alt="/servicios">
+<Layout lang="en" alt="/servicios/">
   <!-- ═══ HERO ═══ -->
   <section class="c-hero">
     <div class="container">

@@ -9,7 +9,7 @@ const larueSteps = [
     kicker: 'Competiciones',
     title: 'Ligas y torneos sin hojas de cálculo.',
     text: 'Clasificaciones, jornadas y cuadros de torneo que se actualizan solos con cada resultado.',
-    media: { type: 'img', src: '/larue/d-ligas-d.webp', frame: 'browser' }
+    media: { type: 'img', src: '/larue/d-ligas-d.webp', alt: 'Ligas y clasificaciones de baloncesto 3x3 en LaRue3x3', frame: 'browser' }
   },
   {
     kicker: 'Mesa de anotación',
@@ -33,7 +33,7 @@ const larueSteps = [
     kicker: 'Jugadores',
     title: 'Cada jugador, con su perfil y sus números.',
     text: 'Fichas completas, líderes estadísticos y comparador de jugadores, actualizados al terminar cada partido.',
-    media: { type: 'img', src: '/larue/d-jugador-d.webp', frame: 'browser' }
+    media: { type: 'img', src: '/larue/d-jugador-d.webp', alt: 'Estadísticas de un jugador de baloncesto en LaRue3x3', frame: 'browser' }
   }
 ];
 
@@ -89,7 +89,7 @@ const features = [
     'Tarjeta de cada jugador en imagen para compartir',
     'Galería de fotos de cada partido y sección de noticias'
   ]},
-  { id: 'estadisticas', title: 'Estadísticas y scouting', items: [
+  { id: 'estadisticas', title: 'Estadísticas de baloncesto y scouting', items: [
     'Medias, totales y valoración (PIR) de cada jugador',
     'Eficiencia de tiro y últimos partidos',
     'Vista global, por temporada y por partido',
@@ -135,6 +135,8 @@ const tech = [
 ];
 
 const faqs = [
+  { q: '¿Qué es LaRue3x3?', a: 'LaRue3x3 es una plataforma web de gestión de baloncesto: organiza ligas y torneos 3x3, lleva la mesa de anotación digital, retransmite el marcador en directo y calcula las estadísticas de jugadores y equipos.' },
+  { q: '¿Qué estadísticas de baloncesto recoge?', a: 'Tiros, rebotes, asistencias, robos, tapones, pérdidas y faltas por jugador, con medias, totales, valoración (PIR), mapa de tiros y líderes de cada competición.' },
   { q: '¿Qué pasa si en el pabellón no hay cobertura?', a: 'La mesa se abre igualmente y sigue anotando. Las acciones se guardan en el dispositivo y se envían solas al volver la conexión, sin duplicar ninguna canasta ni falta.' },
   { q: '¿Hay que instalar una aplicación?', a: 'No. Se usa desde el navegador en cualquier dispositivo y, si se quiere, se instala como app en el móvil o la tablet directamente desde la web.' },
   { q: '¿Sirve para 5x5 además de 3x3?', a: 'Sí. Viene configurada para 3x3 con las reglas FIBA y la modalidad 5x5 (cuatro periodos y 24 segundos de posesión) se activa desde la configuración de la federación.' },
@@ -151,20 +153,20 @@ const faqs = [
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>LaRue3x3 — Plataforma para ligas y torneos de baloncesto 3x3</title>
-  <meta name="description" content="LaRue3x3: ligas, torneos, partidos en directo, estadísticas y mesa de anotación digital para baloncesto 3x3. Proyecto de Walid Sardi Boukhari." />
+  <title>LaRue3x3 | Gestión y estadísticas de baloncesto 3x3</title>
+  <meta name="description" content="LaRue3x3 (La Rue 3x3): plataforma de gestión de ligas y torneos de baloncesto 3x3, con estadísticas de jugadores, directo y mesa de anotación digital." />
   <meta name="author" content="Walid Sardi Boukhari" />
-  <link rel="canonical" href="https://walidsardib.es/larue3x3" />
-  <link rel="alternate" hreflang="es" href="https://walidsardib.es/larue3x3" />
-  <link rel="alternate" hreflang="en" href="https://walidsardib.es/en/larue3x3" />
-  <link rel="alternate" hreflang="x-default" href="https://walidsardib.es/larue3x3" />
+  <link rel="canonical" href="https://walidsardib.es/larue3x3/" />
+  <link rel="alternate" hreflang="es" href="https://walidsardib.es/larue3x3/" />
+  <link rel="alternate" hreflang="en" href="https://walidsardib.es/en/larue3x3/" />
+  <link rel="alternate" hreflang="x-default" href="https://walidsardib.es/larue3x3/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/favicon.svg" />
   <meta name="theme-color" content="#0d0d0c" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="LaRue3x3 — Plataforma para baloncesto 3x3" />
+  <meta property="og:title" content="LaRue3x3 | Gestión y estadísticas de baloncesto 3x3" />
   <meta property="og:description" content="Ligas, torneos, directo, estadísticas y mesa de anotación digital en una sola plataforma." />
-  <meta property="og:url" content="https://walidsardib.es/larue3x3" />
+  <meta property="og:url" content="https://walidsardib.es/larue3x3/" />
   <meta property="og:image" content="https://walidsardib.es/og-larue.png?v=2" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://walidsardib.es/og-larue.png?v=2" />
@@ -172,23 +174,32 @@ const faqs = [
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebSite",
-        "@id": "https://walidsardib.es/#larue",
-        "name": "LaRue3x3",
-        "alternateName": ["LaRue 3x3", "La Rue 3x3", "Larue3x3"],
-        "url": "https://walidsardib.es/larue3x3",
-        "inLanguage": "es"
-      },
-      {
         "@type": "SoftwareApplication",
+        "@id": "https://walidsardib.es/larue3x3/#app",
         "name": "LaRue3x3",
-        "alternateName": ["LaRue 3x3", "La Rue 3x3"],
+        "alternateName": ["LaRue 3x3", "La Rue 3x3", "LaRue"],
         "applicationCategory": "SportsApplication",
         "operatingSystem": "Web",
-        "url": "https://walidsardib.es/larue3x3",
-        "description": "Plataforma para organizar ligas y torneos de baloncesto 3x3: partidos en directo, estadísticas y mesa de anotación digital.",
+        "url": "https://walidsardib.es/larue3x3/",
+        "sameAs": [DEMO],
+        "image": "https://walidsardib.es/og-larue.png",
+        "screenshot": ["https://walidsardib.es/larue/d-ligas-d.webp", "https://walidsardib.es/larue/d-jugador-d.webp"],
+        "description": "LaRue3x3 (La Rue 3x3): plataforma de gestión de ligas y torneos de baloncesto 3x3, con estadísticas de jugadores, directo y mesa de anotación digital.",
         "inLanguage": "es",
+        "featureList": features.flatMap(g => g.items),
+        "offers": plans.map(p => ({ "@type": "Offer", "name": p.name, "price": p.price, "priceCurrency": "EUR", "description": "Cuota mensual" })),
         "author": { "@type": "Person", "name": "Walid Sardi Boukhari", "url": "https://walidsardib.es/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://walidsardib.es/" },
+          { "@type": "ListItem", "position": 2, "name": "LaRue3x3", "item": "https://walidsardib.es/larue3x3/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
       }
     ]
   })} />
@@ -197,7 +208,7 @@ const faqs = [
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 </head>
 
-<Layout lang="es" alt="/en/larue3x3">
+<Layout lang="es" alt="/en/larue3x3/">
   <!-- ═══ HERO: vídeo dentro de "LaRue3x3"; al hacer scroll se expande a pantalla completa ═══ -->
   <section class="vt vt-larue" id="inicio">
     <div class="vt-sticky">
@@ -231,10 +242,10 @@ const faqs = [
       </a>
 
       <div class="larue-intro">
-        <h1 class="larue-claim reveal-up">La plataforma para organizar ligas y torneos de <span>3x3</span>.</h1>
+        <h1 class="larue-claim reveal-up">LaRue3x3: la plataforma para gestionar ligas y torneos de baloncesto <span>3x3</span>.</h1>
         <p class="larue-desc reveal-up">
           Nació como mi Trabajo de Fin de Grado y lo he convertido en un producto completo:
-          competiciones, partidos en directo, estadísticas y mesa de anotación digital en una sola plataforma.
+          competiciones, partidos en directo, estadísticas de baloncesto y mesa de anotación digital en una sola plataforma de gestión.
           Diseñado, programado y desplegado por mí, de principio a fin.
         </p>
         <div class="h-ctas reveal-up">
@@ -276,7 +287,7 @@ const faqs = [
               <figure class={`story-media frame-${s.media.frame}${i === 0 ? ' is-active' : ''}`} data-media>
                 {s.media.frame === 'browser' && <div class="frame-bar"><span></span><span></span><span></span><em>larue3x3</em></div>}
                 {s.media.type === 'img'
-                  ? <img src={s.media.src} srcset={`${s.media.src.replace('.webp','-sm.webp')} 760w, ${s.media.src} 1280w`} sizes="(max-width: 900px) 92vw, 640px" width="1280" height="800" alt="" loading="lazy" />
+                  ? <img src={s.media.src} srcset={`${s.media.src.replace('.webp','-sm.webp')} 760w, ${s.media.src} 1280w`} sizes="(max-width: 900px) 92vw, 640px" width="1280" height="800" alt={s.media.alt} loading="lazy" />
                   : <video muted loop playsinline preload="none" poster={s.media.poster} data-src={s.media.src}></video>}
               </figure>
             ))}
@@ -316,7 +327,7 @@ const faqs = [
       <!-- ═══ FUNCIONES: ficha completa ═══ -->
       <section class="l-block" id="funciones">
         <h2 class="l-h2 reveal-up">Todo lo que incluye</h2>
-        <p class="l-sub reveal-up">La ficha completa, sin letra pequeña. Todo esto ya funciona en la demo.</p>
+        <p class="l-sub reveal-up">La ficha completa del software de gestión de baloncesto, sin letra pequeña. Todo esto ya funciona en la demo.</p>
         <div class="l-specs">
           {features.map(g => (
             <div class="l-spec" id={`f-${g.id}`}>

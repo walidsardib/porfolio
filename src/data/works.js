@@ -8,7 +8,7 @@ export const works = [
     tech: ['Astro', 'TypeScript', 'CSS'],
     img: '/assets/work/tacos-hero.webp',
     live: 'https://tacosstreet.es',
-    caseStudy: '/projects/tacosstreet',
+    caseStudy: '/projects/tacosstreet/',
     featured: true,
     year: '2026'
   },

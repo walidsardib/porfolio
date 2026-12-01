@@ -9,7 +9,7 @@ const larueSteps = [
     kicker: 'Competitions',
     title: 'Leagues and tournaments without spreadsheets.',
     text: 'Standings, matchdays and tournament brackets that update themselves with every result.',
-    media: { type: 'img', src: '/larue/d-ligas-d.webp', frame: 'browser' }
+    media: { type: 'img', src: '/larue/d-ligas-d.webp', alt: '3x3 basketball leagues and standings in LaRue3x3', frame: 'browser' }
   },
   {
     kicker: 'Scoring table',
@@ -33,7 +33,7 @@ const larueSteps = [
     kicker: 'Players',
     title: 'Every player, with their own profile and numbers.',
     text: 'Full player profiles, statistical leaders and a player comparison tool, updated after every game.',
-    media: { type: 'img', src: '/larue/d-jugador-d.webp', frame: 'browser' }
+    media: { type: 'img', src: '/larue/d-jugador-d.webp', alt: 'Basketball player statistics in LaRue3x3', frame: 'browser' }
   }
 ];
 
@@ -135,6 +135,8 @@ const tech = [
 ];
 
 const faqs = [
+  { q: 'What is LaRue3x3?', a: 'LaRue3x3 is a web platform for basketball management: it runs 3x3 leagues and tournaments, provides a digital scoring table, shows the score live and calculates player and team statistics.' },
+  { q: 'Which basketball statistics does it record?', a: 'Shots, rebounds, assists, steals, blocks, turnovers and fouls per player, with averages, totals, efficiency rating (PIR), shot charts and competition leaders.' },
   { q: 'What happens if there is no signal in the arena?', a: 'The scoring table still opens and keeps recording. Actions are stored on the device and sent automatically when the connection returns, without duplicating a single basket or foul.' },
   { q: 'Do we need to install an app?', a: 'No. It runs in the browser on any device and, if you want, it can be installed as an app on a phone or tablet straight from the website.' },
   { q: 'Does it work for 5x5 as well as 3x3?', a: 'Yes. It comes set up for 3x3 with FIBA rules, and 5x5 (four periods and a 24-second shot clock) can be enabled from the federation settings.' },
@@ -151,20 +153,20 @@ const faqs = [
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>LaRue3x3 — Platform for 3x3 basketball leagues and tournaments</title>
-  <meta name="description" content="LaRue3x3: leagues, tournaments, live games, statistics and a digital scoring table for 3x3 basketball. A project by Walid Sardi Boukhari." />
+  <title>LaRue3x3 | 3x3 basketball management and statistics</title>
+  <meta name="description" content="LaRue3x3 (La Rue 3x3): management platform for 3x3 basketball leagues and tournaments, with player statistics, live games and a digital scoring table." />
   <meta name="author" content="Walid Sardi Boukhari" />
-  <link rel="canonical" href="https://walidsardib.es/en/larue3x3" />
-  <link rel="alternate" hreflang="es" href="https://walidsardib.es/larue3x3" />
-  <link rel="alternate" hreflang="en" href="https://walidsardib.es/en/larue3x3" />
-  <link rel="alternate" hreflang="x-default" href="https://walidsardib.es/larue3x3" />
+  <link rel="canonical" href="https://walidsardib.es/en/larue3x3/" />
+  <link rel="alternate" hreflang="es" href="https://walidsardib.es/larue3x3/" />
+  <link rel="alternate" hreflang="en" href="https://walidsardib.es/en/larue3x3/" />
+  <link rel="alternate" hreflang="x-default" href="https://walidsardib.es/larue3x3/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/favicon.svg" />
   <meta name="theme-color" content="#0d0d0c" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="LaRue3x3 — Platform for 3x3 basketball" />
+  <meta property="og:title" content="LaRue3x3 | 3x3 basketball management and statistics" />
   <meta property="og:description" content="Leagues, tournaments, live games, statistics and a digital scoring table in one platform." />
-  <meta property="og:url" content="https://walidsardib.es/en/larue3x3" />
+  <meta property="og:url" content="https://walidsardib.es/en/larue3x3/" />
   <meta property="og:locale" content="en_GB" />
   <meta property="og:image" content="https://walidsardib.es/og-larue.png?v=2" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -173,23 +175,32 @@ const faqs = [
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebSite",
-        "@id": "https://walidsardib.es/#larue",
-        "name": "LaRue3x3",
-        "alternateName": ["LaRue 3x3", "La Rue 3x3", "Larue3x3"],
-        "url": "https://walidsardib.es/en/larue3x3",
-        "inLanguage": "en"
-      },
-      {
         "@type": "SoftwareApplication",
+        "@id": "https://walidsardib.es/en/larue3x3/#app",
         "name": "LaRue3x3",
-        "alternateName": ["LaRue 3x3", "La Rue 3x3"],
+        "alternateName": ["LaRue 3x3", "La Rue 3x3", "LaRue"],
         "applicationCategory": "SportsApplication",
         "operatingSystem": "Web",
-        "url": "https://walidsardib.es/en/larue3x3",
-        "description": "Platform to run 3x3 basketball leagues and tournaments: live games, statistics and a digital scoring table.",
+        "url": "https://walidsardib.es/en/larue3x3/",
+        "sameAs": [DEMO],
+        "image": "https://walidsardib.es/og-larue.png",
+        "screenshot": ["https://walidsardib.es/larue/d-ligas-d.webp", "https://walidsardib.es/larue/d-jugador-d.webp"],
+        "description": "LaRue3x3 (La Rue 3x3): management platform for 3x3 basketball leagues and tournaments, with player statistics, live games and a digital scoring table.",
         "inLanguage": "en",
+        "featureList": features.flatMap(g => g.items),
+        "offers": plans.map(p => ({ "@type": "Offer", "name": p.name, "price": p.price, "priceCurrency": "EUR", "description": "Monthly fee" })),
         "author": { "@type": "Person", "name": "Walid Sardi Boukhari", "url": "https://walidsardib.es/en/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://walidsardib.es/en/" },
+          { "@type": "ListItem", "position": 2, "name": "LaRue3x3", "item": "https://walidsardib.es/en/larue3x3/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
       }
     ]
   })} />
@@ -198,7 +209,7 @@ const faqs = [
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 </head>
 
-<Layout lang="en" alt="/larue3x3">
+<Layout lang="en" alt="/larue3x3/">
   <!-- ═══ HERO: vídeo dentro de "LaRue3x3"; al hacer scroll se expande a pantalla completa ═══ -->
   <section class="vt vt-larue" id="top">
     <div class="vt-sticky">
@@ -231,7 +242,7 @@ const faqs = [
       </a>
 
       <div class="larue-intro">
-        <h1 class="larue-claim reveal-up">The platform to run <span>3x3</span> leagues and tournaments.</h1>
+        <h1 class="larue-claim reveal-up">LaRue3x3: the platform to run <span>3x3</span> basketball leagues and tournaments.</h1>
         <p class="larue-desc reveal-up">
           It started as my final-year project and I have turned it into a complete product:
           competitions, live games, statistics and a digital scoring table in a single platform.
@@ -276,7 +287,7 @@ const faqs = [
               <figure class={`story-media frame-${s.media.frame}${i === 0 ? ' is-active' : ''}`} data-media>
                 {s.media.frame === 'browser' && <div class="frame-bar"><span></span><span></span><span></span><em>larue3x3</em></div>}
                 {s.media.type === 'img'
-                  ? <img src={s.media.src} srcset={`${s.media.src.replace('.webp','-sm.webp')} 760w, ${s.media.src} 1280w`} sizes="(max-width: 900px) 92vw, 640px" width="1280" height="800" alt="" loading="lazy" />
+                  ? <img src={s.media.src} srcset={`${s.media.src.replace('.webp','-sm.webp')} 760w, ${s.media.src} 1280w`} sizes="(max-width: 900px) 92vw, 640px" width="1280" height="800" alt={s.media.alt} loading="lazy" />
                   : <video muted loop playsinline preload="none" poster={s.media.poster} data-src={s.media.src}></video>}
               </figure>
             ))}
