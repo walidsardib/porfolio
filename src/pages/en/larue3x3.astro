@@ -142,9 +142,9 @@ const faqs = [
   { q: 'Does it work for 5x5 as well as 3x3?', a: 'Yes. It comes set up for 3x3 with FIBA rules, and 5x5 (four periods and a 24-second shot clock) can be enabled from the federation settings.' },
   { q: 'Who can run the scoring table for a game?', a: 'The scorekeepers assigned to that game. If there is no scorekeeper, the federation can allow the coach to run it.' },
   { q: 'Can we get our data out of the platform?', a: 'Yes. Standings, players and games can be exported to Excel, there are printable reports, and the administrator can download a full backup.' },
-  { q: 'Can we try it first?', a: 'Yes. The public demo is open, every plan includes a 30-day free trial, and I can give you a guided demo with your own competitions.' },
+  { q: 'Can we try it first?', a: 'Yes. The public demo is open, every plan includes a 7-day free trial, and I can give you a guided demo with your own competitions.' },
   { q: 'What happens if we go over the plan limits?', a: 'The platform lets you know when you try to create a competition, team or management user above the limit. You can change plan at any time.' },
-  { q: 'What happens when the trial ends or a payment is due?', a: 'You get a reminder 7 days before, and there are 7 days of grace after the due date. After that the federation’s site is paused, without deleting any data, until it is reactivated.' },
+  { q: 'What happens when the trial ends or a payment is due?', a: 'You get a reminder beforehand. The trial ends on its date; an overdue payment has 7 days of grace. After that the federation’s site is paused, without deleting any data, until it is reactivated.' },
   { q: 'Do fans count as users?', a: 'No. Limits only count management users (administrators, organisers, scorekeepers and coaches). The public and fans are unlimited.' }
 ];
 ---
@@ -357,12 +357,12 @@ const faqs = [
                 <li>{pl.domain ? 'Your own domain' : 'Platform subdomain'}</li>
                 <li>Unlimited public and fans</li>
               </ul>
-              <a class={`h-btn ${pl.featured ? 'h-btn-solid' : 'h-btn-ghost'}`} href={`mailto:walidsardib@gmail.com?subject=${encodeURIComponent('LaRue3x3 trial · ' + pl.name + ' plan')}`}>Try it free for 30 days</a>
+              <a class={`h-btn ${pl.featured ? 'h-btn-solid' : 'h-btn-ghost'}`} href={`mailto:walidsardib@gmail.com?subject=${encodeURIComponent('LaRue3x3 trial · ' + pl.name + ' plan')}`}>Try it free for 7 days</a>
             </article>
           ))}
         </div>
         <p class="l-plans-note reveal-up">
-          30-day free trial on any plan. A reminder 7 days before the trial ends or a payment is due, and 7 days of grace
+          7-day free trial on any plan. A reminder before the trial ends or a payment is due. Payments have 7 days of grace
           afterwards; if it is not renewed, the site is paused without deleting any data.
           Management users are administrators, organisers, scorekeepers and coaches.
         </p>
@@ -423,7 +423,7 @@ const faqs = [
       </section>
 
       <div class="larue-cta reveal-up">
-        <p>Running 3x3 competitions? Try it free for 30 days or ask me for a demo with your own leagues.</p>
+        <p>Running 3x3 competitions? Try it free for 7 days or ask me for a demo with your own leagues.</p>
         <div class="h-ctas">
           <a class="h-btn h-btn-solid" href={DEMO} target="_blank" rel="noopener">See live demo</a>
           <a class="h-btn h-btn-ghost" href="mailto:walidsardib@gmail.com?subject=LaRue3x3%20guided%20demo">Request a guided demo</a>

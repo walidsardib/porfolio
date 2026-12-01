@@ -142,9 +142,9 @@ const faqs = [
   { q: '¿Sirve para 5x5 además de 3x3?', a: 'Sí. Viene configurada para 3x3 con las reglas FIBA y la modalidad 5x5 (cuatro periodos y 24 segundos de posesión) se activa desde la configuración de la federación.' },
   { q: '¿Quién puede llevar la mesa de un partido?', a: 'Los anotadores designados para ese partido. Si no hay anotador, la federación puede permitir que lo lleve el entrenador.' },
   { q: '¿Podemos sacar los datos de la plataforma?', a: 'Sí. Clasificaciones, jugadores y partidos se exportan a Excel, hay informes imprimibles y el administrador puede descargar una copia de seguridad completa.' },
-  { q: '¿Se puede probar antes?', a: 'Sí. La demo pública está abierta, todos los planes incluyen 30 días de prueba gratis y puedo hacerte una demostración guiada con tus propias competiciones.' },
+  { q: '¿Se puede probar antes?', a: 'Sí. La demo pública está abierta, todos los planes incluyen 7 días de prueba gratis y puedo hacerte una demostración guiada con tus propias competiciones.' },
   { q: '¿Qué pasa si superamos los límites del plan?', a: 'La plataforma avisa al intentar crear una competición, un equipo o un usuario de gestión por encima del límite. Se puede cambiar de plan en cualquier momento.' },
-  { q: '¿Qué pasa si se acaba la prueba o vence el pago?', a: 'Se avisa 7 días antes y, tras el vencimiento, hay 7 días de gracia. Después la web de la federación se pausa, sin borrar ningún dato, hasta que se reactiva.' },
+  { q: '¿Qué pasa si se acaba la prueba o vence el pago?', a: 'Se avisa antes de que ocurra. La prueba termina en su fecha; un pago vencido tiene 7 días de gracia. Después la web de la federación se pausa, sin borrar ningún dato, hasta que se reactiva.' },
   { q: '¿Los aficionados cuentan como usuarios?', a: 'No. Los límites solo cuentan los usuarios de gestión (administradores, organizadores, anotadores y entrenadores). El público y los aficionados son ilimitados.' }
 ];
 ---
@@ -357,13 +357,13 @@ const faqs = [
                 <li>{pl.domain ? 'Dominio propio' : 'Subdominio de la plataforma'}</li>
                 <li>Público y aficionados ilimitados</li>
               </ul>
-              <a class={`h-btn ${pl.featured ? 'h-btn-solid' : 'h-btn-ghost'}`} href={`mailto:walidsardib@gmail.com?subject=${encodeURIComponent('Prueba de LaRue3x3 · plan ' + pl.name)}`}>Probar 30 días gratis</a>
+              <a class={`h-btn ${pl.featured ? 'h-btn-solid' : 'h-btn-ghost'}`} href={`mailto:walidsardib@gmail.com?subject=${encodeURIComponent('Prueba de LaRue3x3 · plan ' + pl.name)}`}>Probar 7 días gratis</a>
             </article>
           ))}
         </div>
         <p class="l-plans-note reveal-up">
-          30 días de prueba gratis en cualquier plan. Aviso 7 días antes de que termine la prueba o venza el pago y
-          7 días de gracia después; si no se renueva, la web se pausa sin borrar ningún dato.
+          7 días de prueba gratis en cualquier plan. Aviso antes de que termine la prueba o venza el pago. Los pagos tienen
+          7 días de gracia; si no se renueva, la web se pausa sin borrar ningún dato.
           Los usuarios de gestión son administradores, organizadores, anotadores y entrenadores.
         </p>
       </section>
@@ -423,7 +423,7 @@ const faqs = [
       </section>
 
       <div class="larue-cta reveal-up">
-        <p>¿Organizas competiciones de 3x3? Pruébalo 30 días gratis o pídeme una demo con tus propias ligas.</p>
+        <p>¿Organizas competiciones de 3x3? Pruébalo 7 días gratis o pídeme una demo con tus propias ligas.</p>
         <div class="h-ctas">
           <a class="h-btn h-btn-solid" href={DEMO} target="_blank" rel="noopener">Ver demo en vivo</a>
           <a class="h-btn h-btn-ghost" href="mailto:walidsardib@gmail.com?subject=Demo%20guiada%20de%20LaRue3x3">Pedir una demo guiada</a>
